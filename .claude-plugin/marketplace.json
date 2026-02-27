@@ -1,0 +1,22 @@
+{
+  "name": "dnb-superpowers-marketplace",
+  "owner": {
+    "name": "DmitryBespalov"
+  },
+  "metadata": {
+    "description": "Customized superpowers with autonomous workflow preferences",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DmitryBespalov/superpowers.git"
+      },
+      "description": "Customized superpowers: fast-track brainstorming, auto-decide execution strategy, strict review enforcement",
+      "version": "4.3.2",
+      "strict": true
+    }
+  ]
+}
